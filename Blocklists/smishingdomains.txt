@@ -97,3 +97,5 @@ click-v.pages.dev
 click-x.pages.dev
 click-y.pages.dev
 click-z.pages.dev
+nannywicked.com
+velvetsparkdates.com
