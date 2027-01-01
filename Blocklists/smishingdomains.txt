@@ -122,3 +122,4 @@ babe.bio
 shortiner.site
 harborpulse.site
 bdnews-desk.pages.dev
+shorterns.site
