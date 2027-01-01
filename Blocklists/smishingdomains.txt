@@ -82,7 +82,6 @@ click-b.pages.dev
 click-a.pages.dev
 click-c.pages.dev
 effectivecpmnetwork.com
-click-h.pages.dev
 click-i.pages.dev
 click-k.pages.dev
 click-l.pages.dev
@@ -132,3 +131,5 @@ full-measure.org
 vidox.net
 flushpersist.com
 protrafficinspector.com
+fastklix.mom
+sltb.io
